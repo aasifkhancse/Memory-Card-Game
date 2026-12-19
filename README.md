@@ -290,8 +290,6 @@ The game can be improved with additional features:
 
 ## 📸 Screenshots
 
-Add your project screenshots here.
-
 markdown
 ![Memory Card Game](img.jpg)
 
