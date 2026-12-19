@@ -292,9 +292,9 @@ The game can be improved with additional features:
 
 Add your project screenshots here.
 
-```markdown
+markdown
 ![Memory Card Game](img.jpg)
-```
+
 
 ---
 
